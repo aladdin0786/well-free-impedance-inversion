@@ -1,0 +1,16 @@
+# Keep seismic records out of this repository at any nesting depth.
+*.[sS][gG][yY]*
+*.[sS][eE][gG][yY]*
+*.[sS][eE][gG]-[yY]*
+# Local training artifacts and the original research archive
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.npy
+*.npz
+*.zip
+outputs_inv/
+outputs_diag/
+__pycache__/
+*.py[cod]
